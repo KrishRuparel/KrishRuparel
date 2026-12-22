@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0b0b14" />
+    <meta
+      name="description"
+      content="Projects, music, and ventures by Krish Ruparel, Managing Director of K.R.E.S.T and founder of RHYTHM."
+    />
+    <title>Krish Ruparel</title>
+    <link rel="stylesheet" href="portfolio.css" />
+    <script src="portfolio.js" defer></script>
+  </head>
+  <body id="top">
+    <a class="skip" href="#projects">Skip to projects</a>
+    <header class="masthead">
+      <a class="nameplate" href="#top">Krish Ruparel</a>
+      <nav aria-label="Portfolio">
+        <a href="#projects">Projects</a><a href="#music">Music</a
+        ><a href="#about">About</a>
+      </nav>
+    </header>
+    <main>
+      <section class="hero" aria-labelledby="intro">
+        <div class="hero-copy">
+          <h1 id="intro">Krish Ruparel</h1>
+          <p>I build systems, brands, and revenue engines.</p>
+          <div class="links">
+            <a class="primary" href="#projects"
+              >Explore my work <span aria-hidden="true">↘</span></a
+            ><a href="mailto:krish.ruparel@krestholdings.com"
+              >Work with me <span aria-hidden="true">↗</span></a
+            >
+          </div>
+        </div>
+        <div
+          class="stage"
+          role="img"
+          aria-label="A gold wireframe grand piano rotates and transforms into a circuit board as you scroll"
+        >
+          <canvas id="scene" aria-hidden="true"></canvas>
+        </div>
+        <button
+          type="button"
+          class="motion"
+          id="motion"
+          aria-pressed="false"
+          hidden
+        >
+          Pause motion
+        </button>
+      </section>
+
+      <section id="projects" class="chapter">
+        <h2 class="reveal">What I build</h2>
+        <div class="project-list">
+          <article class="project reveal" data-art="terminal">
+            <div>
+              <h3>LocalDesk</h3>
+              <p>
+                Download an Ollama model, chat offline, work through code, and
+                export to Word or PDF.
+              </p>
+              <div class="links">
+                <a href="https://github.com/KrishRuparel/localdesk">GitHub ↗</a
+                ><a
+                  href="https://github.com/KrishRuparel/localdesk/releases/latest/download/LocalDesk.zip"
+                  >Download ↗</a
+                >
+              </div>
+            </div>
+            <div class="project-art terminal" aria-hidden="true">
+              <i></i><i></i><i></i>
+            </div>
+          </article>
+          <article class="project reveal" data-art="network">
+            <div>
+              <h3>K.R.E.S.T</h3>
+              <p>
+                I build systems and ventures that K.R.E.S.T now supports and
+                funds. As Managing Director, I also help clients turn strategy
+                into software and operating workflows.
+              </p>
+              <a href="https://krestconsulting.in/">K.R.E.S.T Consulting ↗</a>
+            </div>
+            <div class="project-art network" aria-hidden="true">
+              <i></i><i></i><i></i><i></i>
+            </div>
+          </article>
+          <article class="project reveal" data-art="branch">
+            <div>
+              <h3>Qwen Code</h3>
+              <p>
+                A contribution to fix a hang in the Windows standalone updater
+                and preserve the current installation when a running process
+                times out.
+              </p>
+              <a href="https://github.com/QwenLM/qwen-code/pull/20784"
+                >Read the pull request ↗</a
+              >
+            </div>
+            <div class="project-art branch" aria-hidden="true">
+              <i></i><i></i><i></i>
+            </div>
+          </article>
+        </div>
+        <details class="reveal">
+          <summary>Explore the K.R.E.S.T portfolio</summary>
+          <dl class="index">
+            <div>
+              <dt>RELAI</dt>
+              <dd>AI conversations, lead qualification, and CRM handoff.</dd>
+            </div>
+            <div>
+              <dt>Nestra</dt>
+              <dd>
+                Property and resident operations for hostels, co-living, and
+                hospitality.
+              </dd>
+            </div>
+            <div>
+              <dt>theos</dt>
+              <dd>
+                An internal system for company records, relationships, and
+                ownership.
+              </dd>
+            </div>
+            <div>
+              <dt>Mail Studio</dt>
+              <dd>
+                Internal tools for newsletters, subscribers, and campaigns.
+              </dd>
+            </div>
+            <div>
+              <dt>TexOS Forge</dt>
+              <dd>QR-linked factory maintenance and operations.</dd>
+            </div>
+            <div>
+              <dt>hostkr</dt>
+              <dd>
+                Affordable student hosting built on bare-metal servers and
+                cPanel.
+              </dd>
+            </div>
+            <div>
+              <dt>Kreview Technologies</dt>
+              <dd>
+                From tech reviews to digital trust and review intelligence.
+              </dd>
+            </div>
+            <div>
+              <dt>PlayKar Digital</dt>
+              <dd>
+                Brand, growth, and digital work across retail, clinics, and
+                hospitality.
+              </dd>
+            </div>
+          </dl>
+          <p>
+            <a href="https://krestholdings.com/systems/"
+              >See the K.R.E.S.T systems directory ↗</a
+            >
+          </p>
+        </details>
+      </section>
+
+      <section id="music" class="chapter music">
+        <div class="reveal">
+          <h2>Music came first.</h2>
+          <p>
+            In 2019, I put a piano recording on Spotify. Learning what happened
+            after I uploaded it led to PlayKar Records and eventually RHYTHM,
+            the music distribution and artist operations platform I founded.
+          </p>
+          <div class="links">
+            <a href="https://feeltherhythm.in/">Explore RHYTHM ↗</a
+            ><a href="https://open.spotify.com/artist/0kMImgh5LlItdlTTZvkG9Y"
+              >Listen on Spotify ↗</a
+            >
+          </div>
+        </div>
+        <div class="record reveal" aria-hidden="true">
+          <div></div>
+          <i></i>
+        </div>
+      </section>
+
+      <section id="about" class="chapter">
+        <h2 class="reveal">Beyond the build</h2>
+        <div class="about-grid">
+          <article class="about reveal">
+            <h3>Education</h3>
+            <ul>
+              <li>NIFT Delhi · B.FTech, in progress</li>
+              <li>
+                The Wharton School · Business Foundations professional program
+              </li>
+              <li>Yale University · Financial Economics and Markets course</li>
+              <li>
+                Berklee College of Music · Music Business and Industry Strategy
+                professional program
+              </li>
+            </ul>
+          </article>
+          <article class="about reveal">
+            <h3>Other chapters</h3>
+            <p>
+              I founded Judgemental Clothing and Savage Gaming Company, interned
+              at Nahar Industrial Enterprises and AlonOS, and worked with NIFT
+              Delhi’s Film and Photography Club, Aarambh, and Enactus.
+            </p>
+            <div class="links">
+              <a href="https://www.linkedin.com/in/krishruparel/">LinkedIn ↗</a
+              ><a href="https://www.behance.net/krishruparel">Behance ↗</a>
+            </div>
+          </article>
+        </div>
+        <details class="reveal">
+          <summary>More of my work and credentials</summary>
+          <p>
+            Classical Piano Grade 6 (Trinity College London), Indian Vocal Year
+            6 (Prayag Sangeet Samiti), Game Development with Unity, DELF B1
+            French, NIFT × Khadi Fashion Show, Nagarik Sansad, and first prize
+            for Nukkad Naatak with Aarambh at IIIT Delhi.
+          </p>
+          <p>
+            Earlier GitHub work includes
+            <a href="https://github.com/KrishRuparel/Wastetoresource"
+              >Waste to Resource</a
+            >
+            and
+            <a href="https://github.com/KrishRuparel/googlecodein"
+              >Google Code-in</a
+            >.
+          </p>
+        </details>
+      </section>
+      <footer class="chapter end reveal">
+        <h2>Work with me</h2>
+        <p>
+          For custom software, LocalDesk development, or a project with
+          K.R.E.S.T.
+        </p>
+        <a href="mailto:krish.ruparel@krestholdings.com"
+          >krish.ruparel@krestholdings.com ↗</a
+        ><a class="top-link" href="#top">Back to top ↑</a>
+      </footer>
+    </main>
+  </body>
+</html>

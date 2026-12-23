@@ -16,6 +16,7 @@ My first piano release led me to build PlayKar Records and [RHYTHM](https://feel
 
 - **LocalDesk.** Free offline chat with Ollama, coding help, and Word or PDF exports. [Repository](https://github.com/KrishRuparel/localdesk) · [Download](https://github.com/KrishRuparel/localdesk/releases/latest/download/LocalDesk.zip)
 - **Qwen Code.** A contribution to fix a Windows standalone updater hang. [Pull request](https://github.com/QwenLM/qwen-code/pull/20784)
+- **K.R.E.S.T.** I own the K.R.E.S.T GitHub organization, which houses six private software repositories.
 
 ### Ventures and operating systems
 
